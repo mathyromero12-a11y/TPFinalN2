@@ -1,0 +1,14 @@
+¿El trabajo remoto mejora o reduce el rendimiento?
+Se puede observar en el análisis realizado los siguientes datos:
+Forma de trabajo
+Presencial: 3,23%
+Remoto: 3,28%
+Estos datos indican que entre el trabajo remoto y presencial hay una mínima diferencia de aproximadamente 0.05%, de mejora en el rendimiento en el trabajo remoto, esto indica que los trabajadores remotos tienen un mejor rendimiento en sus labores. 
+
+¿Qué departamentos presentan mayores oportunidades de mejora?
+Al analizar el promedio de los departamentos se pueden observar que la mayoría tienen un promedio mayor o igual a 3.27.
+ Sin embargo, algunos departamentos se encuentran por debajo de este promedio y presentan oportunidad de mejora los departamentos en cuestión son Operations y Sales.
+Para obtener oportunidad de mejora en dichos departamentos se podría implementar:
+Capacitaciones al personal.
+Incentivos por cumplimiento de objetivos.
+Acompañamiento al personal.
